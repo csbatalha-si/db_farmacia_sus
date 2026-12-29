@@ -1,0 +1,9 @@
+venv/
+backups/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+*.pdf
+*.csv
+*.sql.gz
