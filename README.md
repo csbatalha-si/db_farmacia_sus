@@ -20,6 +20,20 @@ Unidades de dispensação enfrentam desafios críticos como controle de cotas me
 * **Auditoria & Controle de Acesso (RBAC):** Separação de menus entre perfis (`FARMACEUTICO` vs. `ATENDENTE`), bloqueio de edição direta de saldo e registro obrigatório de justificativa para perdas, descartes e ajustes de inventário.
 * **Relatórios Gerenciais:** Consolidação de saídas por período, grupo clínico, marca/fabricante e município de origem, com exportação pronta para planilhas.
 
+## 🖼️ Telas do Sistema
+
+### 1. Balcão de Dispensação e Controle de Cota
+![Balcão de Dispensação](imagens/01_dispensacao.png)
+
+### 2. Cadastro de Pacientes e Emissão de Laudos
+![Pacientes e Laudos](imagens/02_pacientes_laudos.png)
+
+### 3. Auditoria de Estoque e Rastreabilidade
+![Auditoria de Estoque](imagens/03_auditoria.png)
+
+### 4. Relatórios Gerenciais para a Direção
+![Relatórios Gerenciais](imagens/04_relatorios.png)
+
 ## 🚀 Como Executar Localmente
 
 1. **Clone o repositório:**
