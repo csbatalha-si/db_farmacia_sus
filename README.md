@@ -22,17 +22,29 @@ Unidades de dispensação enfrentam desafios críticos como controle de cotas me
 
 ## 🖼️ Telas do Sistema
 
-### 1. Balcão de Dispensação e Controle de Cota
-![Balcão de Dispensação](imagens/01_dispensacao.png)
+### 1. 01 dispensacao
+![01 dispensacao](imagens/01_dispensacao.png)
 
-### 2. Cadastro de Pacientes e Emissão de Laudos
-![Pacientes e Laudos](imagens/02_pacientes_laudos.png)
+### 2. 02 pacientes laudos
+![02 pacientes laudos](imagens/02_pacientes_laudos.png)
 
-### 3. Auditoria de Estoque e Rastreabilidade
-![Auditoria de Estoque](imagens/03_auditoria.png)
+### 3. 03 Cadastro de pacientes Emisssao de laudos
+![03 Cadastro de pacientes Emisssao de laudos](imagens/03_Cadastro%20de_pacientes_Emisssao%20de%20laudos.png)
 
-### 4. Relatórios Gerenciais para a Direção
-![Relatórios Gerenciais](imagens/04_relatorios.png)
+### 4. 04 Gestao de Estoque e Catálogo
+![04 Gestao de Estoque e Catálogo](imagens/04%20Gestao%20de%20Estoque%20e%20Cat%C3%A1logo.png)
+
+### 5. 05 Gestao de Estoque  Ajuste Auditado
+![05 Gestao de Estoque  Ajuste Auditado](imagens/05%20Gestao%20de%20Estoque%20_Ajuste%20Auditado.png)
+
+### 6. 06 Gestao de Esoque Editar Lote
+![06 Gestao de Esoque Editar Lote](imagens/06%20Gestao%20de%20Esoque_Editar%20Lote.png)
+
+### 7. 07 Relatorio Gerenciais Dispensação aos Pacientes
+![07 Relatorio Gerenciais Dispensação aos Pacientes](imagens/07%20Relatorio%20Gerenciais_Dispensa%C3%A7%C3%A3o%20aos%20Pacientes.png)
+
+### 8. 08 Relatorio Gerencias  Todas as Saidas
+![08 Relatorio Gerencias  Todas as Saidas](imagens/08%20Relatorio%20Gerencias%20_Todas%20as%20Saidas.png)
 
 ## 🚀 Como Executar Localmente
 
